@@ -1,11 +1,11 @@
-### 🔍 리뷰미
+## 🔍 리뷰미
 
-#### 팀 블로그
-- [팀 블로그](https://review-me-blog.github.io/blog)
+### 팀 블로그
+ - [팀 블로그](https://review-me-blog.github.io/blog)
 
-#### FE
-  - [[FE] 기술 스택](https://github.com/woowacourse-teams/2024-review-me/wiki/%5BFE%5D-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
-  - [[FE] 코드 컨벤션](https://github.com/woowacourse-teams/2024-review-me/wiki/%5BFE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
-#### BE
-  - [BE] 기술 스택
-  - [BE] 코드 컨벤션
+### FE
+ - [[FE] 기술 스택](https://github.com/woowacourse-teams/2024-review-me/wiki/%5BFE%5D-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+ - [[FE] 코드 컨벤션](https://github.com/woowacourse-teams/2024-review-me/wiki/%5BFE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+### BE
+ - [BE] 기술 스택
+ - [BE] 코드 컨벤션
