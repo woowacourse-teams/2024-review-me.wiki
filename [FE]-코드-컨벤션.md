@@ -224,7 +224,8 @@ const Component = ({a, b}: ComponentProps) => {
 }
 ```
 
-- props에서 `children`을 사용하는 경우에 타입을 `PropsWithChildren<>`로 지정한다.
+- props에서 `children`을 optional로 사용하는 경우에는 `PropsWithChildren<>` 타입을 사용한다.
+- `children`이 필수로 필요한 경우에는 `EssentialPropsWithChildren<>` 타입을 사용한다. 
 
 # 10. CSS
 
@@ -244,3 +245,7 @@ font-size: 10rem;
 |Wrapper|하나의 요소를 감쌀 때 사용한다.|
 |List|`ul` 태그를 사용할 때 권장한다.|
 |Item|`li` 태그 또는 반복되는 요소를 사용할 때 권장한다.|
+
+# 11. 문자열
+- Number를 문자열로 형변환할 때는 `toString()`을 사용한다.
+  - `toString()`을 null이나 undefined인 값에 수행하면 에러를 내므로 더 안정적인 코드를 작성할 수 있다.
