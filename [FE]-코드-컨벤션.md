@@ -15,6 +15,10 @@
   // src/pages/Home
   import { Header, Footer } from "./components";
   ```
+- svg를 import 할때 뒤애 Icon을 붙인다.
+```tsx
+import SearchIcon from '@/assets/search.svg'
+```
 
 # 1. 변수(함수)명
 
