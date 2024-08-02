@@ -1,4 +1,5 @@
 # 🔍 리뷰미
+- [리뷰미 그라운드 룰](https://github.com/woowacourse-teams/2024-review-me/wiki/%E2%98%9D%F0%9F%8F%BB-%EB%A6%AC%EB%B7%B0%EB%AF%B8-%ED%8C%80%EC%9D%98-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 ## 팀 블로그
  - [팀 블로그](https://review-me-blog.github.io/blog)
