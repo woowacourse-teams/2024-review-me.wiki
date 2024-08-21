@@ -12,4 +12,4 @@
  - [[BE] 코드 컨벤션](https://github.com/woowacourse-teams/2024-review-me/wiki/%5BBE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ## COMMON
 - [[COMMON] Git,Issue,PR,Branch 컨벤션](https://github.com/woowacourse-teams/2024-review-me/wiki/%5BCOMMON%5D-Git,Issue,PR,Branch-%EC%BB%A8%EB%B2%A4%EC%85%98)
--[시멘틱 버저닝 가이드](https://github.com/woowacourse-teams/2024-review-me/wiki/%EC%8B%9C%EB%A9%98%ED%8B%B1-%EB%B2%84%EC%A0%80%EB%8B%9D-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [[COMMON] 시멘틱 버저닝 가이드](https://github.com/woowacourse-teams/2024-review-me/wiki/%EC%8B%9C%EB%A9%98%ED%8B%B1-%EB%B2%84%EC%A0%80%EB%8B%9D-%EA%B0%80%EC%9D%B4%EB%93%9C)
