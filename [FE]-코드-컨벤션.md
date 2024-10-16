@@ -110,7 +110,6 @@
   ```
 - 하나의 페이지에서만 사용되는 컴포넌트는 `src/pages` 하위에서 관리하고, 여러 페이지에서 공통적으로 사용되는 컴포넌트는 `src/components` 하위에서 관리한다.
 - 컴포넌트에 종속되지 않는 `hooks`, `global style`, `type`, `api` 등은 `src/` 하위에서 관리한다.
-
   ```tsx
   📂src
   └ 📂hooks
@@ -119,6 +118,18 @@
   └ 📂apis
   └ 📂constants
   ```
+- 특정 컴포넌트에서만 사용되는 하위 컴포넌트, 훅은 부모 폴더 내부에 components, hooks 폴더를 생성해서 위치시킨다.
+- 기능이 많은 페이지의 경우, 세부 기능별로 폴더를 관리한다.
+  ```tsx
+  📂ReviewWritingPage
+  └ 📂constants
+  └ 📂form
+  └ 📂layout
+  └ 📂modals
+  ```
+
+
+
 
 - 컴포넌트 파일명은 index로 통일한다.
 
